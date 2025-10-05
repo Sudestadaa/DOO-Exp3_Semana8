@@ -1,0 +1,1 @@
+SELECT * FROM cine_db.cartelera;
